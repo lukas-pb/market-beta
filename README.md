@@ -37,7 +37,7 @@ $$R_{i,t} = \alpha_i + \beta_i R_{m,t} + \gamma_i (R_{m,t} \cdot D_t) + \varepsi
 ## 📈 Results & Interpretation
 
 ### 1. Volatility Regimes
-The model successfully identifies major stress episodes (e.g., 2020 COVID crash) using a 21-day rolling volatility measure.
+The model utilizes a 21-day rolling volatility measure of SPY returns to identify market states. This allows for a clear distinction between "Normal" market conditions and "High-Stress" episodes across the 2010–2024 sample period, providing the basis for the dummy variable $D_t$.
 
 ### 2. Hypothesis Testing
 We test the null hypothesis $H_0: \gamma = 0$. 
